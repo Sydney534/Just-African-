@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5EBD0">
+  <title>Create account | Just African</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <header class="site-header auth-header"><a class="brand" href="index.html">Just <span>African</span></a><a class="back-link" href="index.html">Back to home</a></header>
+  <main class="auth-wrap">
+    <section class="auth-panel">
+      <p class="eyebrow">JOIN THE COMMUNITY</p>
+      <h1>Create your account.</h1>
+      <p class="auth-subtitle">Set up your Just African account and get connected.</p>
+      <form id="signupForm" class="auth-form">
+        <label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Your name" required>
+        <label for="signupEmail">Email address</label><input id="signupEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="signupPassword">Password</label><input id="signupPassword" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required>
+        <label for="confirmPassword">Confirm password</label><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Enter your password again" minlength="8" required>
+        <button class="button button-primary auth-submit" type="submit">Create account</button>
+        <p class="form-message" id="signupMessage" role="status"></p>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+    </section>
+    <aside class="auth-aside"><div class="auth-mark">JA</div><h2>Your voice belongs here.</h2><p>Discover conversations, share your perspective, and connect with people across Africa.</p></aside>
+  </main>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
