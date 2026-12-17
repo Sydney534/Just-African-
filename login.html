@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5EBD0">
+  <title>Log in | Just African</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <header class="site-header auth-header"><a class="brand" href="index.html">Just <span>African</span></a><a class="back-link" href="index.html">Back to home</a></header>
+  <main class="auth-wrap">
+    <section class="auth-panel">
+      <p class="eyebrow">WELCOME BACK</p>
+      <h1>Good to have you back.</h1>
+      <p class="auth-subtitle">Log in to continue to Just African.</p>
+      <form id="loginForm" class="auth-form">
+        <label for="loginEmail">Email address</label><input id="loginEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="loginPassword">Password</label><input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
+        <button class="button button-primary auth-submit" type="submit">Log in</button>
+        <p class="form-message" id="loginMessage" role="status"></p>
+      </form>
+      <p class="auth-switch">New to Just African? <a href="signup.html">Create an account</a></p>
+    </section>
+    <aside class="auth-aside"><div class="auth-mark">JA</div><h2>Pick up where you left off.</h2><p>Your community and conversations are waiting for you.</p></aside>
+  </main>
+  <script type="module" src="auth.js"></script>
+</body>
+</html>
