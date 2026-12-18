@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5EBD0">
+  <meta name="description" content="Social Network — connect, share and discover with people around the world.">
+  <title>Home | Social Network</title>
+  <link rel="stylesheet" href="social.css">
+</head>
+<body class="sn-app">
+  <aside class="side-nav">
+    <a class="sn-logo" href="index.html" aria-label="Social Network home">SN<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a class="nav-item active" href="#feed" data-view="feed"><span class="nav-icon">⌂</span>Home</a>
+      <a class="nav-item" href="#explore" data-view="explore"><span class="nav-icon">⌕</span>Explore</a>
+      <a class="nav-item" href="#notifications" data-view="notifications"><span class="nav-icon">♡</span>Notifications</a>
+      <a class="nav-item" href="#messages" data-view="messages"><span class="nav-icon">✉</span>Messages</a>
+      <a class="nav-item" href="#profile" data-view="profile"><span class="nav-icon">◎</span>Profile</a>
+    </nav>
+    <button class="compose-side" id="focusComposer">Create post <span>＋</span></button>
+    <div class="side-bottom"><div class="mini-avatar">S</div><div><strong>Your profile</strong><small>@yourusername</small></div><button class="more-btn" aria-label="More options">•••</button></div>
+  </aside>
+
+  <main class="feed-column" id="feed">
+    <header class="mobile-header"><a class="sn-logo" href="index.html">SN<span>.</span></a><button class="mobile-compose" id="mobileCompose" aria-label="Create post">＋</button></header>
+    <div class="preview-note">Interface preview · Sample content, not live user posts</div>
+    <div class="feed-heading"><div><h1>Home</h1><p>Your world, your conversations.</p></div><button class="icon-button" aria-label="Feed settings">☷</button></div>
+    <div class="feed-tabs" role="tablist"><button class="feed-tab selected" data-feed="foryou" role="tab" aria-selected="true">For You</button><button class="feed-tab" data-feed="following" role="tab" aria-selected="false">Following</button></div>
+    <section class="stories" aria-label="Stories"><div class="story own"><div class="story-ring"><span>＋</span></div><small>Your story</small></div><div class="story"><div class="story-ring ring-a"><span>AM</span></div><small>Amelia</small></div><div class="story"><div class="story-ring ring-b"><span>JL</span></div><small>Jordan</small></div><div class="story"><div class="story-ring ring-c"><span>RK</span></div><small>Ravi</small></div><div class="story"><div class="story-ring ring-d"><span>MC</span></div><small>Mateo</small></div><div class="story"><div class="story-ring ring-e"><span>SK</span></div><small>Sofia</small></div></section>
+    <form class="composer" id="postForm"><div class="avatar avatar-you">S</div><div class="composer-main"><textarea id="postText" maxlength="500" rows="2" placeholder="What's happening in your world?" aria-label="Write a post"></textarea><div class="composer-bottom"><span class="composer-hint">Share a thought with your community</span><button class="post-button" type="submit" disabled>Post</button></div></div></form>
+    <section class="posts" id="posts" aria-label="Feed posts">
+      <article class="post-card" data-author="Amelia Morgan" data-following="true"><div class="post-top"><div class="avatar avatar-a">AM</div><div class="post-author"><strong>Amelia Morgan <span class="verified">✓</span></strong><small>@ameliamorgan · 2h</small></div><button class="more-btn" aria-label="Post options">•••</button></div><p class="post-copy">A little reminder to stay curious. There are so many interesting stories, places and people to discover. What have you been learning lately?</p><div class="post-art art-one"><span>STAY<br>CURIOUS<span class="art-dot">.</span></span><small>GOOD THINGS TAKE DISCOVERY</small></div><div class="post-stats"><span>128 likes</span><span>18 comments · 9 reposts</span></div><div class="post-actions"><button class="post-action like-action" aria-pressed="false">♡ <span>Like</span></button><button class="post-action">▢ <span>Comment</span></button><button class="post-action">↗ <span>Repost</span></button><button class="post-action save-action" aria-pressed="false">♧ <span>Save</span></button></div></article>
+      <article class="post-card" data-author="Jordan Lee" data-following="false"><div class="post-top"><div class="avatar avatar-b">JL</div><div class="post-author"><strong>Jordan Lee</strong><small>@jordanlee · 4h</small></div><button class="more-btn" aria-label="Post options">•••</button></div><p class="post-copy">What's one song you can listen to over and over without getting tired of it? Looking for something new to add to my playlist.</p><div class="post-stats"><span>64 likes</span><span>32 comments · 4 reposts</span></div><div class="post-actions"><button class="post-action like-action" aria-pressed="false">♡ <span>Like</span></button><button class="post-action">▢ <span>Comment</span></button><button class="post-action">↗ <span>Repost</span></button><button class="post-action save-action" aria-pressed="false">♧ <span>Save</span></button></div></article>
+      <div class="empty-following" id="followingEmpty" hidden><strong>Your Following feed starts here.</strong><p>Posts from accounts you follow will appear in this tab.</p></div>
+    </section>
+  </main>
+
+  <aside class="right-column">
+    <label class="search-box"><span>⌕</span><input type="search" placeholder="Search Social Network" aria-label="Search Social Network"></label>
+    <section class="right-card"><div class="card-heading"><h2>Popular topics</h2><a href="#explore">See all</a></div><a class="topic" href="#explore"><small>DISCOVER · WORLDWIDE</small><strong>#CreativeLife</strong><span>12.8K posts</span></a><a class="topic" href="#explore"><small>COMMUNITY · TODAY</small><strong>#EverydayStories</strong><span>8,420 posts</span></a><a class="topic" href="#explore"><small>TECHNOLOGY · TRENDING</small><strong>#FutureIdeas</strong><span>5,106 posts</span></a></section>
+    <section class="right-card suggestions"><div class="card-heading"><h2>People to discover</h2><a href="#explore">See all</a></div><div class="suggestion"><div class="avatar avatar-c">RK</div><div><strong>Ravi Kumar</strong><small>@ravikumar</small></div><button class="follow-button">Follow</button></div><div class="suggestion"><div class="avatar avatar-d">MC</div><div><strong>Mateo Cruz</strong><small>@mateocruz</small></div><button class="follow-button">Follow</button></div><div class="suggestion"><div class="avatar avatar-e">SK</div><div><strong>Sofia Kim</strong><small>@sofiakim</small></div><button class="follow-button">Follow</button></div></section>
+    <footer class="app-footer"><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#help">Help</a><span>© 2026 Social Network</span></footer>
+  </aside>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation"><a class="current" href="#feed" aria-label="Home">⌂</a><a href="#explore" aria-label="Explore">⌕</a><a href="#create" id="mobileCreate" aria-label="Create post">＋</a><a href="#notifications" aria-label="Notifications">♡</a><a href="#profile" aria-label="Profile">◎</a></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="social-app.js"></script>
+</body>
+</html>
